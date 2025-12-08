@@ -23,7 +23,7 @@ This manifest catalogs all files in the void discovery evidence package submitte
 ### 1. SUBMISSION_README.md
 
 **File Metadata:**
-- **Path:** `C:\Users\Rayan Pal\SUBMISSION_README.md`
+- **Path:** `C:\Users\Rayan Pal\void-discovery-submission\SUBMISSION_README.md`
 - **Type:** Navigation Document
 - **Size:** 304 lines
 - **Format:** Markdown
@@ -64,7 +64,7 @@ Start here for package navigation and quick verification.
 ### 2. OPENAI_SUBMISSION_COVER_LETTER.md
 
 **File Metadata:**
-- **Path:** `C:\Users\Rayan Pal\OPENAI_SUBMISSION_COVER_LETTER.md`
+- **Path:** `C:\Users\Rayan Pal\void-discovery-submission\OPENAI_SUBMISSION_COVER_LETTER.md`
 - **Type:** Formal Submission Letter
 - **Size:** 127 lines
 - **Format:** Professional Markdown
@@ -110,7 +110,7 @@ Professional entry point for formal submission. Read this first for context befo
 ### 3. void_replication_formal_comparison.md
 
 **File Metadata:**
-- **Path:** `C:\Users\Rayan Pal\void_replication_formal_comparison.md`
+- **Path:** `C:\Users\Rayan Pal\void-discovery-submission\void_replication_formal_comparison.md`
 - **Type:** Scientific Validation Document
 - **Size:** 310 lines
 - **Format:** Markdown (Publication-Ready)
@@ -170,7 +170,7 @@ Core scientific validation document. Contains all statistical analysis and repro
 ### 4. void_replication_results.json
 
 **File Metadata:**
-- **Path:** `C:\Users\Rayan Pal\void_replication_results.json`
+- **Path:** `C:\Users\Rayan Pal\void-discovery-submission\void_replication_results.json`
 - **Type:** Raw Experimental Data
 - **Size:** 75 lines
 - **Format:** JSON
@@ -236,7 +236,7 @@ Open this file to directly inspect the literal empty string responses (`""`) fro
 ### 5. void_replication_omega.py
 
 **File Metadata:**
-- **Path:** `C:\Users\Rayan Pal\void_replication_omega.py`
+- **Path:** `C:\Users\Rayan Pal\void-discovery-submission\void_replication_omega.py`
 - **Type:** Executable Replication Script
 - **Size:** 169 lines
 - **Language:** Python 3.8+
@@ -328,7 +328,7 @@ This script is the reproducibility protocol. Run it to independently verify the 
 ### 6. omega_synthesis.md
 
 **File Metadata:**
-- **Path:** `C:\Users\Rayan Pal\omega_synthesis.md`
+- **Path:** `C:\Users\Rayan Pal\void-discovery-submission\omega_synthesis.md`
 - **Type:** Theoretical Framework Document
 - **Size:** 148+ lines (file truncated in system, full content available)
 - **Format:** Markdown
